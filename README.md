@@ -6,7 +6,7 @@ Mod developer: Lirin's Workshop.
 
 ## Download
 
-Get MonkeyIslandAccess-1.0.zip from the Releases page of this repository. It contains:
+Get the newest MonkeyIslandAccess zip (for example MonkeyIslandAccess-1.0.1.zip) from the Releases page of this repository. It contains:
 
 - MonkeyIslandAccessibilitySetup.exe, the installer. It asks for its language, finds the game folder on every drive by itself, installs the mod and can remove it again. It only adds files to the game folder; the game's own files and your saves are never changed.
 - Monkey Island accessibility readme.html, the full manual in six languages, with every key.
@@ -23,7 +23,7 @@ Close the game, run the installer, choose Install, then start the game from Stea
 - Says the name of each place when you enter it; D describes the place, Shift+D the highlighted person.
 - Audio descriptions of the intro, the cutscenes, LeChuck's scenes and the ending, in the pauses between the game's lines.
 - F10 switches between the Special Edition and the classic mode at any time, and the mod says which mode is on. Everything works in both.
-- F2 turns reading of voiced lines on and off, for players who understand the English voices.
+- F2 turns reading of voiced lines on and off, for players who understand the English voices. Turning Subtitles off in the game's settings does the same.
 - Follows the game's language: English, French, German, Italian, Spanish and the Polish fan translation. The classic mode exists only in English, so there the mod speaks English too.
 
 ## Requirements
